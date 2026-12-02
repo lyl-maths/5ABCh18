@@ -82,75 +82,75 @@
 <body class="bg-slate-100 text-slate-900 flex flex-col">
 
     <!-- ================= 畫面一：iPad 寬屏免捲動登入與小鍵盤選學號 ================= -->
-    <section id="screen-start" class="min-h-dvh flex items-center justify-center p-2 sm:p-3">
-        <div class="bg-white rounded-3xl w-full max-w-6xl p-3.5 sm:p-5 shadow-xl border-4 border-indigo-200 flex flex-col justify-between">
-            <div class="text-center mb-2">
-                <span class="inline-flex items-center gap-1.5 bg-indigo-100 text-indigo-900 font-black px-3 py-0.5 rounded-full text-xs">
+    <section id="screen-start" class="min-h-dvh flex items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-3xl w-full max-w-6xl p-4 sm:p-6 shadow-xl border-4 border-indigo-200 flex flex-col justify-between">
+            <div class="text-center mb-3">
+                <span class="inline-flex items-center gap-1.5 bg-indigo-100 text-indigo-900 font-black px-3.5 py-1 rounded-full text-xs sm:text-sm">
                     🧭 小五數學 × 數碼素養探索任務
                 </span>
-                <h1 class="text-lg sm:text-2xl font-black text-slate-900 tracking-tight mt-0.5">
+                <h1 class="text-xl sm:text-3xl font-black text-slate-900 tracking-tight mt-1">
                     跨越時空解碼任務：數字密碼大挑戰
                 </h1>
             </div>
 
-            <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4 items-stretch">
+            <div class="grid grid-cols-1 md:grid-cols-12 gap-4 items-stretch">
                 <!-- 左欄：觸控數字小鍵盤選學號 -->
-                <div class="md:col-span-6 bg-slate-50 border-2 border-slate-200 rounded-2xl p-2.5 sm:p-3 flex flex-col justify-between">
-                    <div class="font-black text-slate-800 text-xs sm:text-sm mb-1">
+                <div class="md:col-span-6 bg-slate-50 border-2 border-slate-200 rounded-2xl p-3 sm:p-4 flex flex-col justify-between">
+                    <div class="font-black text-slate-800 text-sm sm:text-base mb-1.5">
                         👤 1. 用小鍵盤點選你的學號（1–45）：
                     </div>
 
-                    <div class="bg-white border-2 border-indigo-400 rounded-xl px-3.5 py-1 mb-1.5 flex items-center justify-between shadow-inner">
-                        <span class="text-xs font-bold text-slate-500">目前學號：</span>
-                        <span id="keypad-display" class="font-mono font-black text-xl sm:text-2xl text-slate-400 tracking-wider">未選擇</span>
-                        <span class="text-xs font-black text-indigo-700 bg-indigo-50 px-2 py-0.5 rounded-md">號</span>
+                    <div class="bg-white border-2 border-indigo-400 rounded-xl px-4 py-1.5 mb-2 flex items-center justify-between shadow-inner">
+                        <span class="text-xs sm:text-sm font-bold text-slate-500">目前學號：</span>
+                        <span id="keypad-display" class="font-mono font-black text-2xl sm:text-3xl text-slate-400 tracking-wider">未選擇</span>
+                        <span class="text-xs sm:text-sm font-black text-indigo-700 bg-indigo-50 px-2.5 py-0.5 rounded-md">號</span>
                     </div>
 
-                    <div class="grid grid-cols-3 gap-1.5">
-                        <button type="button" onclick="pressKeypad('1')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">1</button>
-                        <button type="button" onclick="pressKeypad('2')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">2</button>
-                        <button type="button" onclick="pressKeypad('3')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">3</button>
-                        <button type="button" onclick="pressKeypad('4')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">4</button>
-                        <button type="button" onclick="pressKeypad('5')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">5</button>
-                        <button type="button" onclick="pressKeypad('6')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">6</button>
-                        <button type="button" onclick="pressKeypad('7')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">7</button>
-                        <button type="button" onclick="pressKeypad('8')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">8</button>
-                        <button type="button" onclick="pressKeypad('9')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">9</button>
-                        <button type="button" onclick="clearKeypad()" class="bg-rose-50 hover:bg-rose-100 active:bg-rose-200 border-2 border-rose-300 rounded-xl py-1.5 sm:py-2 font-black text-xs sm:text-sm text-rose-800 transition">清除</button>
-                        <button type="button" onclick="pressKeypad('0')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-1.5 sm:py-2 font-black text-base sm:text-lg text-slate-900 shadow-2xs transition">0</button>
-                        <button type="button" onclick="backspaceKeypad()" class="bg-amber-50 hover:bg-amber-100 active:bg-amber-200 border-2 border-amber-300 rounded-xl py-1.5 sm:py-2 font-black text-xs sm:text-sm text-amber-900 transition">⌫ 退格</button>
+                    <div class="grid grid-cols-3 gap-2">
+                        <button type="button" onclick="pressKeypad('1')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">1</button>
+                        <button type="button" onclick="pressKeypad('2')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">2</button>
+                        <button type="button" onclick="pressKeypad('3')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">3</button>
+                        <button type="button" onclick="pressKeypad('4')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">4</button>
+                        <button type="button" onclick="pressKeypad('5')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">5</button>
+                        <button type="button" onclick="pressKeypad('6')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">6</button>
+                        <button type="button" onclick="pressKeypad('7')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">7</button>
+                        <button type="button" onclick="pressKeypad('8')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">8</button>
+                        <button type="button" onclick="pressKeypad('9')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">9</button>
+                        <button type="button" onclick="clearKeypad()" class="bg-rose-50 hover:bg-rose-100 active:bg-rose-200 border-2 border-rose-300 rounded-xl py-2 sm:py-2.5 font-black text-sm sm:text-base text-rose-800 transition">清除</button>
+                        <button type="button" onclick="pressKeypad('0')" class="bg-white hover:bg-indigo-50 active:bg-indigo-200 border-2 border-slate-300 rounded-xl py-2 sm:py-2.5 font-black text-lg sm:text-xl text-slate-900 shadow-2xs transition">0</button>
+                        <button type="button" onclick="backspaceKeypad()" class="bg-amber-50 hover:bg-amber-100 active:bg-amber-200 border-2 border-amber-300 rounded-xl py-2 sm:py-2.5 font-black text-sm sm:text-base text-amber-900 transition">⌫ 退格</button>
                     </div>
                 </div>
 
                 <!-- 右欄：活動時間選擇 ＋ SEN 位值圖例 ＋ 啟動按鈕 -->
-                <div class="md:col-span-6 bg-slate-50 border-2 border-slate-200 rounded-2xl p-2.5 sm:p-3 flex flex-col justify-between">
+                <div class="md:col-span-6 bg-slate-50 border-2 border-slate-200 rounded-2xl p-3 sm:p-4 flex flex-col justify-between">
                     <div>
-                        <div class="font-black text-slate-800 text-xs sm:text-sm mb-1.5">
+                        <div class="font-black text-slate-800 text-sm sm:text-base mb-2">
                             ⏱️ 2. 按老師指示選擇活動時間（最後 1 分鐘為終極思考題）：
                         </div>
-                        <div id="duration-selector" class="grid grid-cols-5 gap-1.5 mb-2">
-                            <button type="button" onclick="selectDuration(5, this)" class="dur-btn py-1.5 rounded-xl border-2 border-slate-300 bg-white font-black text-xs sm:text-sm text-slate-700 hover:border-indigo-500 transition">5 分</button>
-                            <button type="button" onclick="selectDuration(8, this)" class="dur-btn py-1.5 rounded-xl border-2 border-slate-300 bg-white font-black text-xs sm:text-sm text-slate-700 hover:border-indigo-500 transition">8 分</button>
-                            <button type="button" onclick="selectDuration(10, this)" class="dur-btn py-1.5 rounded-xl border-2 border-indigo-600 bg-indigo-600 font-black text-xs sm:text-sm text-white shadow-sm transition">10 分</button>
-                            <button type="button" onclick="selectDuration(12, this)" class="dur-btn py-1.5 rounded-xl border-2 border-slate-300 bg-white font-black text-xs sm:text-sm text-slate-700 hover:border-indigo-500 transition">12 分</button>
-                            <button type="button" onclick="selectDuration(15, this)" class="dur-btn py-1.5 rounded-xl border-2 border-slate-300 bg-white font-black text-xs sm:text-sm text-slate-700 hover:border-indigo-500 transition">15 分</button>
+                        <div id="duration-selector" class="grid grid-cols-5 gap-2 mb-3">
+                            <button type="button" onclick="selectDuration(5, this)" class="dur-btn py-2 rounded-xl border-2 border-slate-300 bg-white font-black text-sm sm:text-base text-slate-700 hover:border-indigo-500 transition">5 分</button>
+                            <button type="button" onclick="selectDuration(8, this)" class="dur-btn py-2 rounded-xl border-2 border-slate-300 bg-white font-black text-sm sm:text-base text-slate-700 hover:border-indigo-500 transition">8 分</button>
+                            <button type="button" onclick="selectDuration(10, this)" class="dur-btn py-2 rounded-xl border-2 border-indigo-600 bg-indigo-600 font-black text-sm sm:text-base text-white shadow-sm transition">10 分</button>
+                            <button type="button" onclick="selectDuration(12, this)" class="dur-btn py-2 rounded-xl border-2 border-slate-300 bg-white font-black text-sm sm:text-base text-slate-700 hover:border-indigo-500 transition">12 分</button>
+                            <button type="button" onclick="selectDuration(15, this)" class="dur-btn py-2 rounded-xl border-2 border-slate-300 bg-white font-black text-sm sm:text-base text-slate-700 hover:border-indigo-500 transition">15 分</button>
                         </div>
 
-                        <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-2 text-xs font-bold text-indigo-950 space-y-1 mb-2">
+                        <div class="bg-indigo-50 border border-indigo-200 rounded-xl p-2.5 text-xs sm:text-sm font-bold text-indigo-950 space-y-1.5 mb-3">
                             <div class="leading-snug">
                                 🔊 <strong>提示說明：</strong>開始時預設開啟「位值顏色框線」協助拆解；答對滿 5 題後自動隱藏進入獨立挑戰！
                             </div>
-                            <div class="flex flex-wrap items-center gap-1 pt-0.5">
-                                <span class="pv-badge pv-thousand text-[11px] font-black">千位</span>
-                                <span class="pv-badge pv-hundred text-[11px] font-black">百位</span>
-                                <span class="pv-badge pv-ten text-[11px] font-black">十位</span>
-                                <span class="pv-badge pv-one text-[11px] font-black">個位</span>
-                                <span class="pv-badge pv-zero text-[11px] font-black">補零</span>
+                            <div class="flex flex-wrap items-center gap-1.5 pt-0.5">
+                                <span class="pv-badge pv-thousand text-xs font-black">千位</span>
+                                <span class="pv-badge pv-hundred text-xs font-black">百位</span>
+                                <span class="pv-badge pv-ten text-xs font-black">十位</span>
+                                <span class="pv-badge pv-one text-xs font-black">個位</span>
+                                <span class="pv-badge pv-zero text-xs font-black">補零</span>
                             </div>
                         </div>
                     </div>
 
-                    <button type="button" onclick="startGame()" class="w-full bg-amber-400 hover:bg-amber-300 active:bg-amber-500 text-indigo-950 font-black text-base sm:text-lg py-2.5 rounded-2xl shadow-lg transition animate-pulse-glow">
+                    <button type="button" onclick="startGame()" class="w-full bg-amber-400 hover:bg-amber-300 active:bg-amber-500 text-indigo-950 font-black text-lg sm:text-xl py-3 rounded-2xl shadow-lg transition animate-pulse-glow">
                         🚀 開始解碼大挑戰！
                     </button>
                 </div>
@@ -158,153 +158,152 @@
         </div>
     </section>
 
-    <!-- ================= 畫面二：主闖關介面（全幅寬屏・左右並排・絕不遮底） ================= -->
-    <section id="screen-game" class="hidden min-h-dvh flex flex-col w-full px-2 sm:px-3 py-1.5 sm:py-2">
+    <!-- ================= 畫面二：主闖關介面（全幅上下分佈・特大字體清晰版） ================= -->
+    <section id="screen-game" class="hidden min-h-dvh flex flex-col w-full px-3 sm:px-6 py-2 sm:py-3">
         <!-- 頂部狀態欄（雙擊學號徽章可開啟教師預覽面板） -->
-        <header class="bg-white rounded-2xl px-3 py-1.5 shadow-xs border-2 border-slate-200 flex flex-wrap items-center justify-between gap-1.5 mb-1.5 shrink-0">
-            <div class="flex items-center gap-1.5">
-                <button type="button" ondblclick="openTeacherModal()" title="雙擊開啟教師觀課預覽" class="bg-indigo-100 text-indigo-900 font-black px-2.5 py-1 rounded-xl text-xs sm:text-sm">
+        <header class="bg-white rounded-2xl px-4 py-2 shadow-xs border-2 border-slate-200 flex flex-wrap items-center justify-between gap-2 mb-2 shrink-0">
+            <div class="flex items-center gap-2">
+                <button type="button" ondblclick="openTeacherModal()" title="雙擊開啟教師觀課預覽" class="bg-indigo-100 text-indigo-900 font-black px-3 py-1 rounded-xl text-sm sm:text-base">
                     🕵️ <span id="display-student-name">小偵探</span>
                 </button>
-                <span id="display-level-badge" class="bg-emerald-100 text-emerald-900 font-black px-2.5 py-1 rounded-xl text-xs">
+                <span id="display-level-badge" class="bg-emerald-100 text-emerald-900 font-black px-3 py-1 rounded-xl text-xs sm:text-sm">
                     🟢 Lv.1 基礎檔案
                 </span>
-                <span id="display-shield-badge" class="hidden bg-amber-100 text-amber-900 border border-amber-400 font-black px-2 py-1 rounded-xl text-xs">
+                <span id="display-shield-badge" class="hidden bg-amber-100 text-amber-900 border border-amber-400 font-black px-2.5 py-1 rounded-xl text-xs sm:text-sm">
                     🛡️ 護盾 ×<span id="display-shield-count">0</span>
                 </span>
             </div>
 
             <!-- 統一倒數計時器 -->
-            <div class="flex items-center gap-1.5 bg-amber-50 border-2 border-amber-300 px-2.5 py-0.5 rounded-xl">
-                <span class="text-xs font-bold text-amber-900">⏱️ 剩餘：</span>
-                <span id="display-timer" class="font-mono font-black text-sm sm:text-base text-amber-950">10:00</span>
+            <div class="flex items-center gap-1.5 bg-amber-50 border-2 border-amber-300 px-3 py-1 rounded-xl">
+                <span class="text-xs sm:text-sm font-bold text-amber-900">⏱️ 剩餘：</span>
+                <span id="display-timer" class="font-mono font-black text-base sm:text-lg text-amber-950">10:00</span>
             </div>
 
             <!-- 積分、位值色碼開關與功能按鈕 -->
-            <div class="flex items-center gap-1.5">
-                <span class="bg-slate-100 text-slate-800 font-black px-2.5 py-1 rounded-xl text-xs sm:text-sm">
+            <div class="flex items-center gap-2">
+                <span class="bg-slate-100 text-slate-800 font-black px-3 py-1 rounded-xl text-sm sm:text-base">
                     ⭐ <span id="display-score">0</span>
                 </span>
-                <button id="btn-toggle-color" type="button" onclick="togglePlaceValueColor()" class="bg-purple-600 text-white font-black px-2.5 py-1 rounded-xl text-xs shadow-2xs transition">
+                <button id="btn-toggle-color" type="button" onclick="togglePlaceValueColor()" class="bg-purple-600 text-white font-black px-3 py-1 rounded-xl text-xs sm:text-sm shadow-2xs transition">
                     🎨 位值色碼：開
                 </button>
-                <button id="btn-top-refcard" type="button" onclick="toggleRefCard()" class="bg-sky-600 hover:bg-sky-500 text-white font-black px-2.5 py-1 rounded-xl text-xs shadow-2xs transition">
+                <button id="btn-top-refcard" type="button" onclick="toggleRefCard()" class="bg-sky-600 hover:bg-sky-500 text-white font-black px-3 py-1 rounded-xl text-xs sm:text-sm shadow-2xs transition">
                     📖 對照卡
                 </button>
             </div>
         </header>
 
         <!-- 時間進度條 -->
-        <div class="w-full h-1.5 bg-slate-200 rounded-full overflow-hidden mb-1.5 shrink-0">
+        <div class="w-full h-2 bg-slate-200 rounded-full overflow-hidden mb-2 shrink-0">
             <div id="time-progress-bar" class="h-full bg-indigo-600 transition-all duration-500" style="width: 100%;"></div>
         </div>
 
         <!-- 連錯 2 題主動詢問是否開啟顏色提示橫幅 -->
-        <div id="color-offer-banner" class="hidden bg-purple-100 border-2 border-purple-500 text-purple-950 rounded-xl px-3 py-1.5 mb-1.5 shrink-0 flex flex-wrap items-center justify-between gap-2 shadow-sm">
-            <div class="font-black text-xs sm:text-sm flex items-center gap-1.5">
-                <span class="text-base">🎨</span>
+        <div id="color-offer-banner" class="hidden bg-purple-100 border-2 border-purple-500 text-purple-950 rounded-xl px-4 py-2 mb-2 shrink-0 flex flex-wrap items-center justify-between gap-2 shadow-sm">
+            <div class="font-black text-sm sm:text-base flex items-center gap-2">
+                <span class="text-lg">🎨</span>
                 <span>連續答錯 2 題了！需要重新開啟「位值顏色與框線提示」幫你拆解數位嗎？</span>
             </div>
             <div class="flex items-center gap-2">
-                <button type="button" onclick="acceptColorOffer()" class="bg-purple-700 hover:bg-purple-600 text-white font-black px-3 py-1 rounded-lg text-xs shadow-2xs transition">
+                <button type="button" onclick="acceptColorOffer()" class="bg-purple-700 hover:bg-purple-600 text-white font-black px-3.5 py-1.5 rounded-lg text-xs sm:text-sm shadow-2xs transition">
                     ✅ 好呀，開啟顏色提示
                 </button>
-                <button type="button" onclick="declineColorOffer()" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold px-2.5 py-1 rounded-lg text-xs transition">
+                <button type="button" onclick="declineColorOffer()" class="bg-white hover:bg-slate-100 text-slate-700 border border-slate-300 font-bold px-3 py-1.5 rounded-lg text-xs sm:text-sm transition">
                     不用，我自己試
                 </button>
             </div>
         </div>
 
         <!-- 漸進式停頓提示橫幅（25秒觸發） -->
-        <div id="idle-nudge-banner" class="hidden bg-sky-100 border-2 border-sky-400 text-sky-950 rounded-xl px-3 py-1 mb-1.5 shrink-0">
-            <div class="flex items-center gap-2 font-bold text-xs sm:text-sm">
+        <div id="idle-nudge-banner" class="hidden bg-sky-100 border-2 border-sky-400 text-sky-950 rounded-xl px-4 py-1.5 mb-2 shrink-0">
+            <div class="flex items-center gap-2 font-bold text-sm sm:text-base">
                 <span>⏳</span>
                 <span id="idle-nudge-text">小偵探在思考嗎？不確定規律的話，可以點擊「AI 思維錦囊」或打開「對照卡」找線索喔！</span>
             </div>
         </div>
 
-        <!-- 全幅雙欄並排主卡片：左欄題目與密碼，右欄選項與回饋 -->
-        <main class="bg-white rounded-3xl p-3 sm:p-4 shadow-md border-2 border-slate-200 flex-1 grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4 items-stretch">
-            <!-- 【左欄 6 格】：場景標籤、題目、密碼大字展示框、AI 錦囊 -->
-            <div class="md:col-span-6 flex flex-col justify-between bg-slate-50/70 rounded-2xl p-2.5 sm:p-3.5 border border-slate-200">
-                <div>
-                    <div class="flex flex-wrap items-center justify-between gap-1 mb-1.5">
-                        <div class="flex flex-wrap items-center gap-1">
-                            <span id="q-scene-badge" class="bg-indigo-600 text-white font-black px-2.5 py-0.5 rounded-full text-xs">
-                                🏛️ 古羅馬博物館
-                            </span>
-                            <span id="q-type-badge" class="bg-white border border-slate-200 text-slate-700 font-black px-2 py-0.5 rounded-full text-xs">
-                                📜 情境解碼任務
-                            </span>
-                            <span id="q-scaffold-badge" class="hidden bg-emerald-100 text-emerald-900 border border-emerald-400 font-black px-2 py-0.5 rounded-full text-xs">
-                                🛡️ 三選一護航
-                            </span>
-                        </div>
-                        <span id="pv-legend-inline" class="inline-flex items-center gap-1 text-[10px] font-black bg-white px-1.5 py-0.5 rounded-lg border border-slate-300">
-                            <span class="pv-badge pv-thousand text-[10px]">千</span>
-                            <span class="pv-badge pv-hundred text-[10px]">百</span>
-                            <span class="pv-badge pv-ten text-[10px]">十</span>
-                            <span class="pv-badge pv-one text-[10px]">個</span>
-                            <span class="pv-badge pv-zero text-[10px]">零</span>
+        <!-- 全幅上下分佈主卡片：上方題目與密碼大字框，下方大字選項與回饋 -->
+        <main class="bg-white rounded-3xl p-4 sm:p-6 shadow-md border-2 border-slate-200 w-full flex flex-col gap-3">
+            <!-- 【上半部分】：題目與密碼展示區 -->
+            <div>
+                <!-- 題目場景標籤與位值圖例 -->
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <div class="flex flex-wrap items-center gap-2">
+                        <span id="q-scene-badge" class="bg-indigo-600 text-white font-black px-3 py-1 rounded-full text-xs sm:text-sm">
+                            🏛️ 古羅馬博物館
+                        </span>
+                        <span id="q-type-badge" class="bg-slate-100 border border-slate-200 text-slate-700 font-black px-3 py-1 rounded-full text-xs sm:text-sm">
+                            📜 情境解碼任務
+                        </span>
+                        <span id="q-scaffold-badge" class="hidden bg-emerald-100 text-emerald-900 border border-emerald-400 font-black px-3 py-1 rounded-full text-xs sm:text-sm">
+                            🛡️ 三選一護航
                         </span>
                     </div>
+                    <span id="pv-legend-inline" class="inline-flex items-center gap-1.5 text-xs font-black bg-slate-50 px-2.5 py-1 rounded-xl border border-slate-300">
+                        <span class="pv-badge pv-thousand text-xs">千</span>
+                        <span class="pv-badge pv-hundred text-xs">百</span>
+                        <span class="pv-badge pv-ten text-xs">十</span>
+                        <span class="pv-badge pv-one text-xs">個</span>
+                        <span class="pv-badge pv-zero text-xs">零</span>
+                    </span>
+                </div>
 
-                    <h2 id="q-title" class="text-base sm:text-lg font-black text-slate-900 mb-2 leading-snug">
-                        載入題目中...
-                    </h2>
+                <!-- 題目描述（特大清晰字體） -->
+                <h2 id="q-title" class="text-lg sm:text-2xl font-black text-slate-900 mb-3 leading-snug">
+                    載入題目中...
+                </h2>
 
-                    <div id="q-visual-box" class="bg-white border-2 border-slate-300 rounded-2xl px-3 py-2.5 sm:py-3.5 mb-2 text-center shadow-2xs">
-                        <div id="q-visual-caption" class="text-xs font-bold text-slate-500 mb-0.5">文物銘文</div>
-                        <div id="q-visual-text" class="text-3xl sm:text-4xl font-black text-slate-900 tracking-wider huama-font py-0.5">
-                            XXIV
-                        </div>
-                    </div>
-
-                    <div id="ai-audit-box" class="hidden bg-purple-50 border-2 border-purple-300 rounded-2xl p-2.5 mb-2">
-                        <div class="font-black text-purple-950 text-xs mb-1">
-                            🤖 AI 助手提交的解答（請化身事實查核員判斷對錯）：
-                        </div>
-                        <div id="ai-audit-claim" class="bg-white border border-purple-200 rounded-xl px-3 py-1.5 font-black text-sm sm:text-base text-purple-900">
-                            「這組符號代表 24！」
-                        </div>
+                <!-- 視覺情境展示框（超大密碼字體） -->
+                <div id="q-visual-box" class="bg-slate-50 border-2 border-slate-300 rounded-2xl px-4 py-3 sm:py-4 mb-3 text-center shadow-2xs">
+                    <div id="q-visual-caption" class="text-xs sm:text-sm font-bold text-slate-500 mb-1">文物銘文</div>
+                    <div id="q-visual-text" class="text-4xl sm:text-5xl font-black text-slate-900 tracking-wider huama-font py-0.5">
+                        XXIV
                     </div>
                 </div>
 
-                <div id="ai-hint-section" class="pt-1">
-                    <button id="btn-ai-hint" type="button" onclick="revealAiHint()" class="w-full justify-center bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-300 text-indigo-900 font-black px-3 py-1.5 rounded-xl text-xs sm:text-sm inline-flex items-center gap-1.5 transition">
+                <!-- AI 審核專題專用：AI 回答展示區 -->
+                <div id="ai-audit-box" class="hidden bg-purple-50 border-2 border-purple-300 rounded-2xl p-3 sm:p-4 mb-3">
+                    <div class="font-black text-purple-950 text-xs sm:text-sm mb-1.5">
+                        🤖 AI 助手提交的解答（請化身事實查核員判斷對錯）：
+                    </div>
+                    <div id="ai-audit-claim" class="bg-white border border-purple-200 rounded-xl px-4 py-2 font-black text-base sm:text-xl text-purple-900">
+                        「這組符號代表 24！」
+                    </div>
+                </div>
+
+                <!-- 普通題專用：AI 思維錦囊 -->
+                <div id="ai-hint-section" class="mb-1">
+                    <button id="btn-ai-hint" type="button" onclick="revealAiHint()" class="bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-300 text-indigo-900 font-black px-4 py-2 rounded-xl text-sm sm:text-base inline-flex items-center gap-2 transition">
                         <span>💡 呼叫 AI 思維錦囊（只給拆解方法，不給答案）</span>
                     </button>
-                    <div id="ai-hint-box" class="hidden mt-1.5 bg-white border-2 border-indigo-200 rounded-xl px-3 py-1.5 text-xs sm:text-sm text-indigo-950 font-bold leading-snug">
+                    <div id="ai-hint-box" class="hidden mt-2 bg-indigo-50/70 border-2 border-indigo-200 rounded-xl px-4 py-2 text-sm sm:text-base text-indigo-950 font-bold leading-snug">
                     </div>
                 </div>
             </div>
 
-            <!-- 【右欄 6 格】：作答選項區 ＋ 即時解析與下一題按鈕 -->
-            <div class="md:col-span-6 flex flex-col justify-between">
-                <div>
-                    <div class="text-xs font-black text-slate-500 mb-1.5">
-                        👇 點選你的答案：
-                    </div>
+            <!-- 【下半部分】：特大選項按鈕區 ＋ 即時解析與下一題按鈕 -->
+            <div class="border-t-2 border-slate-100 pt-3">
+                <div id="options-container" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3">
+                </div>
 
-                    <div id="options-container" class="grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2">
+                <!-- AI 審核題的第二步：若學生駁回 AI，需選出正確寫法 -->
+                <div id="audit-correction-box" class="hidden bg-amber-50 border-2 border-amber-300 rounded-2xl p-3 sm:p-4 mt-2">
+                    <div class="font-black text-amber-950 text-sm sm:text-base mb-2">
+                        🚨 很好！你決定駁回 AI 的解答。請選出正確的答案來修正它：
                     </div>
-
-                    <div id="audit-correction-box" class="hidden bg-amber-50 border-2 border-amber-300 rounded-2xl p-2.5 mb-2">
-                        <div class="font-black text-amber-950 text-xs sm:text-sm mb-1.5">
-                            🚨 很好！你決定駁回 AI 的解答。請選出正確的答案來修正它：
-                        </div>
-                        <div id="audit-correction-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        </div>
+                    <div id="audit-correction-options" class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
                     </div>
                 </div>
 
-                <div id="feedback-panel" class="hidden rounded-2xl p-3 border-2 flex flex-col gap-2 shadow-xs">
+                <!-- 答題即時回饋與下一題按鈕 -->
+                <div id="feedback-panel" class="hidden mt-3 rounded-2xl p-3.5 sm:p-4 border-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs">
                     <div>
-                        <div id="feedback-title" class="font-black text-sm sm:text-base"></div>
-                        <p id="feedback-detail" class="text-xs sm:text-sm font-bold leading-snug mt-0.5"></p>
-                        <div id="feedback-diff" class="hidden mt-1 text-xs sm:text-sm font-black"></div>
+                        <div id="feedback-title" class="font-black text-base sm:text-lg"></div>
+                        <p id="feedback-detail" class="text-sm sm:text-base font-bold leading-snug mt-0.5"></p>
+                        <div id="feedback-diff" class="hidden mt-1.5 text-sm sm:text-base font-black"></div>
                     </div>
-                    <button id="btn-next-question" type="button" onclick="loadNextQuestion()" class="w-full bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-black py-2.5 px-4 rounded-xl text-sm sm:text-base shadow-md transition">
+                    <button id="btn-next-question" type="button" onclick="loadNextQuestion()" class="w-full sm:w-auto shrink-0 bg-indigo-600 hover:bg-indigo-500 active:bg-indigo-700 text-white font-black py-3 px-6 rounded-xl text-base sm:text-lg shadow-md transition">
                         ➡️ 繼續下一題
                     </button>
                 </div>
@@ -315,74 +314,74 @@
     <!-- ================= 彈窗：精準單區《電子符號對照卡》 ================= -->
     <div id="ref-card-modal" class="hidden fixed inset-0 z-40 bg-slate-900/70 backdrop-blur-xs flex items-center justify-center p-3">
         <div class="bg-white rounded-3xl max-w-2xl w-full shadow-2xl border-4 border-sky-400 overflow-hidden flex flex-col max-h-[90dvh]">
-            <div class="bg-sky-600 text-white px-4 py-2.5 flex items-center justify-between shrink-0">
+            <div class="bg-sky-600 text-white px-4 py-3 flex items-center justify-between shrink-0">
                 <h3 class="font-black text-base sm:text-lg flex items-center gap-2">
                     <span>📖 電子符號對照卡（精準提示版）</span>
                 </h3>
-                <button type="button" onclick="toggleRefCard()" class="bg-sky-800 hover:bg-sky-900 text-white font-black px-3 py-1 rounded-xl text-xs sm:text-sm">
+                <button type="button" onclick="toggleRefCard()" class="bg-sky-800 hover:bg-sky-900 text-white font-black px-3.5 py-1 rounded-xl text-xs sm:text-sm">
                     ✕ 關閉
                 </button>
             </div>
 
             <div class="p-4 overflow-y-auto space-y-3">
                 <div id="ref-zone-roman" class="bg-orange-50 border-2 border-orange-300 rounded-2xl p-3.5">
-                    <h4 class="font-black text-orange-900 text-base mb-2">🟠 橙色區：羅馬數字規則</h4>
-                    <div class="grid grid-cols-4 gap-1.5 text-center font-black text-orange-950 text-sm mb-2">
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">I = 1</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">V = 5</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">X = 10</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">L = 50</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">C = 100</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">D = 500</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">M = 1000</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-orange-200">IV = 4</div>
+                    <h4 class="font-black text-orange-900 text-base sm:text-lg mb-2">🟠 橙色區：羅馬數字規則</h4>
+                    <div class="grid grid-cols-4 gap-2 text-center font-black text-orange-950 text-sm sm:text-base mb-2">
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">I = 1</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">V = 5</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">X = 10</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">L = 50</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">C = 100</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">D = 500</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">M = 1000</div>
+                        <div class="bg-white p-2 rounded-xl border border-orange-200">IV = 4</div>
                     </div>
-                    <ul class="text-xs sm:text-sm font-bold text-orange-900 space-y-1 list-disc list-inside">
+                    <ul class="text-sm font-bold text-orange-900 space-y-1 list-disc list-inside">
                         <li><strong>右加左減：</strong>VI = 6（5+1）；IV = 4（5-1）；XL = 40（50-10）；XC = 90（100-10）。</li>
                         <li><strong>防錯陷阱：</strong>49 必須拆成 40+9 = <strong>XLIX</strong>，不可寫成 IL！</li>
                     </ul>
                 </div>
 
                 <div id="ref-zone-chinese" class="bg-sky-50 border-2 border-sky-300 rounded-2xl p-3.5">
-                    <h4 class="font-black text-sky-900 text-base mb-2">🔵 藍色區：大寫中國數字防偽字表</h4>
-                    <div class="grid grid-cols-5 gap-1.5 text-center font-black text-sky-950 text-sm mb-2">
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">壹 (1)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">貳 (2)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">叄 (3)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">肆 (4)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">伍 (5)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">陸 (6)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">柒 (7)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">捌 (8)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">玖 (9)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">拾 (10)</div>
+                    <h4 class="font-black text-sky-900 text-base sm:text-lg mb-2">🔵 藍色區：大寫中國數字防偽字表</h4>
+                    <div class="grid grid-cols-5 gap-2 text-center font-black text-sky-950 text-sm sm:text-base mb-2">
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">壹 (1)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">貳 (2)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">叄 (3)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">肆 (4)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">伍 (5)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">陸 (6)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">柒 (7)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">捌 (8)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">玖 (9)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">拾 (10)</div>
                     </div>
-                    <div class="grid grid-cols-3 gap-1.5 text-center font-black text-sky-950 text-sm mb-2">
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">佰 (100)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">仟 (1000)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-sky-200">零 (0)</div>
+                    <div class="grid grid-cols-3 gap-2 text-center font-black text-sky-950 text-sm sm:text-base mb-2">
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">佰 (100)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">仟 (1000)</div>
+                        <div class="bg-white p-2 rounded-xl border border-sky-200">零 (0)</div>
                     </div>
-                    <ul class="text-xs sm:text-sm font-bold text-sky-900 space-y-1 list-disc list-inside">
+                    <ul class="text-sm font-bold text-sky-900 space-y-1 list-disc list-inside">
                         <li><strong>防塗改原則：</strong>不可用小寫中國數字「十、百、千」（例如「十」加一撇會變成「千」）。</li>
                         <li><strong>補零規則：</strong>中間有一個或連續幾個 0，只讀寫一個「零」（如 1008 = 壹仟零捌）。</li>
                     </ul>
                 </div>
 
                 <div id="ref-zone-huama" class="bg-emerald-50 border-2 border-emerald-300 rounded-2xl p-3.5">
-                    <h4 class="font-black text-emerald-900 text-base mb-2">🟢 綠色區：中國數碼</h4>
-                    <div class="grid grid-cols-5 gap-1.5 text-center font-black text-emerald-950 huama-font text-base mb-2">
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〡 (1)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〢 (2)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〣 (3)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〤 (4)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〥 (5)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〦 (6)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〧 (7)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〨 (8)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〩 (9)</div>
-                        <div class="bg-white p-1.5 rounded-xl border border-emerald-200">〇 (0)</div>
+                    <h4 class="font-black text-emerald-900 text-base sm:text-lg mb-2">🟢 綠色區：中國數碼</h4>
+                    <div class="grid grid-cols-5 gap-2 text-center font-black text-emerald-950 huama-font text-base sm:text-lg mb-2">
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〡 (1)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〢 (2)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〣 (3)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〤 (4)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〥 (5)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〦 (6)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〧 (7)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〨 (8)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〩 (9)</div>
+                        <div class="bg-white p-2 rounded-xl border border-emerald-200">〇 (0)</div>
                     </div>
-                    <ul class="text-xs sm:text-sm font-bold text-emerald-900 space-y-1 list-disc list-inside">
+                    <ul class="text-sm font-bold text-emerald-900 space-y-1 list-disc list-inside">
                         <li><strong>直橫交錯規則：</strong>相鄰兩位都是 1、2、3 時，必須一豎一橫交錯寫（如 11 寫作 <strong>〡一</strong>，不可寫成 〡〡）。</li>
                         <li><strong>看清偏旁：</strong>〤 是 4，〥 是 5；〦(6) 一點一橫，〧(7) 一點兩橫。</li>
                     </ul>
@@ -396,10 +395,10 @@
         <div class="bg-white rounded-3xl max-w-md w-full p-6 shadow-2xl border-4 border-rose-500 text-center">
             <div class="text-4xl mb-2">🛑</div>
             <h3 class="text-xl font-black text-rose-700 mb-2">偵探總部警告：請勿亂按！</h3>
-            <p class="text-slate-700 font-bold text-sm mb-4 leading-relaxed">
+            <p class="text-slate-700 font-bold text-sm sm:text-base mb-4 leading-relaxed">
                 系統偵測到你作答速度太快（少於 2.5 秒）而且連續答錯！請先冷靜看清楚題目，善用「對照卡」或「AI 思維錦囊」再作答喔！
             </p>
-            <div class="bg-rose-100 text-rose-900 font-black py-2.5 rounded-2xl text-base">
+            <div class="bg-rose-100 text-rose-900 font-black py-2.5 rounded-2xl text-base sm:text-lg">
                 冷卻倒數：<span id="anti-guess-countdown">3</span> 秒
             </div>
         </div>
@@ -427,143 +426,141 @@
     </div>
 
     <!-- ================= 畫面三：數據偏見（Data Bias）最後 1 分鐘互動探究題 ================= -->
-    <section id="screen-bias-modal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-xs flex items-center justify-center p-2.5">
-        <div class="bg-white rounded-3xl max-w-4xl w-full p-4 sm:p-5 shadow-2xl border-4 border-amber-400 text-center max-h-[95dvh] overflow-y-auto flex flex-col justify-between">
+    <section id="screen-bias-modal" class="hidden fixed inset-0 z-50 bg-slate-900/80 backdrop-blur-xs flex items-center justify-center p-3">
+        <div class="bg-white rounded-3xl max-w-4xl w-full p-5 sm:p-6 shadow-2xl border-4 border-amber-400 text-center max-h-[95dvh] overflow-y-auto flex flex-col justify-between">
             <div>
-                <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
-                    <span class="bg-rose-100 text-rose-800 font-black px-3 py-0.5 rounded-full text-xs">
+                <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                    <span class="bg-rose-100 text-rose-800 font-black px-3.5 py-1 rounded-full text-xs sm:text-sm">
                         🕵️ 最後 1 分鐘・終極偵探思考題
                     </span>
-                    <span class="bg-amber-100 text-amber-950 font-mono font-black px-3 py-0.5 rounded-full text-xs border border-amber-400">
+                    <span class="bg-amber-100 text-amber-950 font-mono font-black px-3.5 py-1 rounded-full text-xs sm:text-sm border border-amber-400">
                         ⏳ 距離結束：<span id="bias-timer-display">60</span> 秒
                     </span>
                 </div>
 
-                <h2 class="text-base sm:text-xl font-black text-slate-900 mb-1 leading-snug">
+                <h2 class="text-lg sm:text-2xl font-black text-slate-900 mb-1.5 leading-snug">
                     活動進入最後 1 分鐘！為什麼 AI 很懂羅馬數字，卻常常看錯中國數碼呢？
                 </h2>
-                <p class="text-slate-600 font-bold text-xs mb-2.5">
+                <p class="text-slate-600 font-bold text-xs sm:text-sm mb-3">
                     請在時間結束前，選出你認為最合理的原因：
                 </p>
 
-                <div id="bias-options-container" class="grid grid-cols-1 md:grid-cols-2 gap-2 text-left mb-2.5">
-                    <button type="button" onclick="submitBiasAnswer(0, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-2.5 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-2 transition">
-                        <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">A</span>
+                <div id="bias-options-container" class="grid grid-cols-1 md:grid-cols-2 gap-2.5 text-left mb-3">
+                    <button type="button" onclick="submitBiasAnswer(0, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-3 font-bold text-slate-800 text-sm sm:text-base flex items-center gap-2.5 transition">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">A</span>
                         <span>AI 學習時讀過很多外國英文資料（羅馬數字），但網上中國數碼的資料很少。</span>
                     </button>
-                    <button type="button" onclick="submitBiasAnswer(1, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-2.5 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-2 transition">
-                        <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">B</span>
+                    <button type="button" onclick="submitBiasAnswer(1, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-3 font-bold text-slate-800 text-sm sm:text-base flex items-center gap-2.5 transition">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">B</span>
                         <span>因為電腦螢幕太小，AI 看不清楚中國數碼的直線和橫線。</span>
                     </button>
-                    <button type="button" onclick="submitBiasAnswer(2, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-2.5 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-2 transition">
-                        <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">C</span>
+                    <button type="button" onclick="submitBiasAnswer(2, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-3 font-bold text-slate-800 text-sm sm:text-base flex items-center gap-2.5 transition">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">C</span>
                         <span>因為 AI 只喜歡外國文化，故意不肯學習傳統的中國數碼。</span>
                     </button>
-                    <button type="button" onclick="submitBiasAnswer(3, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-2.5 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-2 transition">
-                        <span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">D</span>
+                    <button type="button" onclick="submitBiasAnswer(3, this)" class="bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-3 font-bold text-slate-800 text-sm sm:text-base flex items-center gap-2.5 transition">
+                        <span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 font-black flex items-center justify-center shrink-0">D</span>
                         <span>因為中國數碼已經被法律禁止使用，所以 AI 沒有權利認識它。</span>
                     </button>
                 </div>
 
-                <div id="bias-feedback-box" class="hidden bg-indigo-50 border-2 border-indigo-300 rounded-xl p-2.5 text-left mb-2">
-                    <div id="bias-feedback-title" class="font-black text-indigo-950 text-sm mb-0.5"></div>
-                    <p class="text-xs sm:text-sm text-indigo-900 leading-snug">
+                <div id="bias-feedback-box" class="hidden bg-indigo-50 border-2 border-indigo-300 rounded-xl p-3 text-left mb-3">
+                    <div id="bias-feedback-title" class="font-black text-indigo-950 text-base mb-1"></div>
+                    <p class="text-sm sm:text-base text-indigo-900 leading-snug">
                         這就叫做<strong>「數據偏見（Data Bias）」</strong>！AI 的知識全靠人類輸入的資料，因為網上羅馬數字資料極多、中國數碼資料極少，AI 才會有「偏科」。用 AI 時更要<strong>自己查證（Fact-Check）</strong>！
                     </p>
                 </div>
             </div>
 
-            <button id="btn-to-report" type="button" onclick="showFinalReport()" class="hidden w-full bg-amber-400 hover:bg-amber-300 text-indigo-950 font-black text-base py-2.5 rounded-2xl shadow-lg transition animate-pulse-glow">
+            <button id="btn-to-report" type="button" onclick="showFinalReport()" class="hidden w-full bg-amber-400 hover:bg-amber-300 text-indigo-950 font-black text-lg py-3 rounded-2xl shadow-lg transition animate-pulse-glow">
                 📊 查看我的「偵探能力雷達圖」成績單！
             </button>
         </div>
     </section>
 
     <!-- ================= 畫面四：個人學習目標掌握度與「鑽石四軸雷達圖」成績單 ================= -->
-    <section id="screen-report" class="hidden min-h-dvh w-full px-2 sm:px-3 py-2 overflow-y-auto">
-        <div class="bg-white rounded-3xl p-3.5 sm:p-5 shadow-xl border-4 border-indigo-200 w-full flex flex-col gap-2.5">
-            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-100 pb-2">
+    <section id="screen-report" class="hidden min-h-dvh w-full px-3 sm:px-6 py-3 overflow-y-auto">
+        <div class="bg-white rounded-3xl p-4 sm:p-6 shadow-xl border-4 border-indigo-200 w-full flex flex-col gap-3">
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-100 pb-2.5">
                 <div>
-                    <span class="bg-indigo-100 text-indigo-900 font-black px-2.5 py-0.5 rounded-full text-xs">
+                    <span class="bg-indigo-100 text-indigo-900 font-black px-3 py-0.5 rounded-full text-xs sm:text-sm">
                         🎓 個人學習診斷報告（Assessment for Learning）
                     </span>
-                    <h2 class="text-lg sm:text-2xl font-black text-slate-900 mt-0.5">
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-900 mt-1">
                         <span id="report-student-name" class="text-indigo-700">小偵探</span> 的時空偵探成績單
                     </h2>
                 </div>
                 <div class="flex items-center gap-2">
-                    <div id="sync-status-badge" class="bg-sky-100 border border-sky-300 text-sky-900 font-black px-3 py-1.5 rounded-2xl text-xs">
+                    <div id="sync-status-badge" class="bg-sky-100 border border-sky-300 text-sky-900 font-black px-3.5 py-2 rounded-2xl text-xs sm:text-sm">
                         ⏳ 正在傳送成績至老師試算表...
                     </div>
-                    <div class="bg-amber-100 border-2 border-amber-300 px-3 py-1 rounded-2xl text-center">
-                        <div class="text-[11px] font-bold text-amber-900">總偵探積分</div>
-                        <div class="text-lg sm:text-xl font-black text-amber-950"><span id="report-total-score">0</span> 分</div>
+                    <div class="bg-amber-100 border-2 border-amber-300 px-4 py-1.5 rounded-2xl text-center">
+                        <div class="text-xs font-bold text-amber-900">總偵探積分</div>
+                        <div class="text-xl sm:text-2xl font-black text-amber-950"><span id="report-total-score">0</span> 分</div>
                     </div>
                 </div>
             </div>
 
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-3 items-center">
-                <!-- 左側：鑽石四軸能力雷達圖 -->
-                <div class="lg:col-span-5 bg-slate-50 border-2 border-slate-200 rounded-2xl p-2 text-center">
-                    <h3 class="font-black text-slate-800 text-sm">💎 四維度偵探能力雷達圖</h3>
-                    <p class="text-[11px] font-bold text-slate-500 mb-1">（紅色虛線圓圈標示你需要重點加強訓練的一角）</p>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-4 items-center">
+                <div class="lg:col-span-5 bg-slate-50 border-2 border-slate-200 rounded-2xl p-3 text-center">
+                    <h3 class="font-black text-slate-800 text-base">💎 四維度偵探能力雷達圖</h3>
+                    <p class="text-xs font-bold text-slate-500 mb-1">（紅色虛線圓圈標示你需要重點加強訓練的一角）</p>
                     <div class="flex justify-center">
                         <canvas id="radar-canvas" width="420" height="250" class="max-w-full h-auto"></canvas>
                     </div>
                 </div>
 
-                <!-- 右側：三大學習目標達成度星級表 ＋ 專屬處方 -->
-                <div class="lg:col-span-7 space-y-2">
-                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2">
-                        <div class="bg-indigo-50 border-2 border-indigo-200 rounded-xl p-2">
-                            <div class="flex justify-between items-center font-black text-indigo-950 text-xs">
+                <div class="lg:col-span-7 space-y-2.5">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-2.5">
+                        <div class="bg-indigo-50 border-2 border-indigo-200 rounded-xl p-2.5">
+                            <div class="flex justify-between items-center font-black text-indigo-950 text-xs sm:text-sm">
                                 <span>① 知識目標（生活用途）</span>
                                 <span id="goal-knowledge-stars" class="text-amber-600">⭐⭐⭐</span>
                             </div>
-                            <p class="text-[11px] font-bold text-indigo-800 mt-0.5">理解三類數字系統在生活場景中的實際價值。</p>
+                            <p class="text-xs font-bold text-indigo-800 mt-1">理解三類數字系統在生活場景中的實際價值。</p>
                         </div>
 
-                        <div class="bg-purple-50 border-2 border-purple-200 rounded-xl p-2">
-                            <div class="flex justify-between items-center font-black text-purple-950 text-xs">
+                        <div class="bg-purple-50 border-2 border-purple-200 rounded-xl p-2.5">
+                            <div class="flex justify-between items-center font-black text-purple-950 text-xs sm:text-sm">
                                 <span>③ 態度目標（AI Fact-Check）</span>
                                 <span id="goal-attitude-stars" class="text-purple-700">⭐⭐⭐</span>
                             </div>
-                            <p class="text-[11px] font-bold text-purple-800 mt-0.5">面對 AI 助手建議時能主動核對不盲信。</p>
+                            <p class="text-xs font-bold text-purple-800 mt-1">面對 AI 助手建議時能主動核對不盲信。</p>
                         </div>
                     </div>
 
-                    <div class="bg-emerald-50 border-2 border-emerald-200 rounded-xl p-2 space-y-1">
-                        <div class="font-black text-emerald-950 text-xs">② 技能目標（符號互化與辨錯）</div>
-                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1 text-xs font-bold text-emerald-900">
+                    <div class="bg-emerald-50 border-2 border-emerald-200 rounded-xl p-2.5 space-y-1.5">
+                        <div class="font-black text-emerald-950 text-xs sm:text-sm">② 技能目標（符號互化與辨錯）</div>
+                        <div class="grid grid-cols-1 sm:grid-cols-3 gap-1.5 text-xs sm:text-sm font-bold text-emerald-900">
                             <div>🏛️ 羅馬：<span id="goal-skill-roman">⭐⭐⭐</span></div>
                             <div>🏦 大寫：<span id="goal-skill-chinese">⭐⭐</span></div>
                             <div>🍜 數碼：<span id="goal-skill-huama">⭐⭐</span></div>
                         </div>
                     </div>
 
-                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-2.5">
-                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1">
-                            <h3 class="font-black text-amber-950 text-xs sm:text-sm">
+                    <div class="bg-amber-50 border-2 border-amber-300 rounded-2xl p-3">
+                        <div class="flex flex-wrap items-center justify-between gap-2 mb-1.5">
+                            <h3 class="font-black text-amber-950 text-sm sm:text-base">
                                 💡 給你的專屬下一步學習建議
                             </h3>
-                            <div id="recommended-worksheet-badge" class="bg-rose-600 text-white font-black px-3 py-0.5 rounded-full text-xs shadow-2xs">
+                            <div id="recommended-worksheet-badge" class="bg-rose-600 text-white font-black px-3.5 py-0.5 rounded-full text-xs sm:text-sm shadow-2xs">
                                 📋 回家任務：工作紙 A
                             </div>
                         </div>
-                        <ul id="report-advice-list" class="space-y-1 text-xs text-slate-800 font-bold">
+                        <ul id="report-advice-list" class="space-y-1.5 text-xs sm:text-sm text-slate-800 font-bold">
                         </ul>
                     </div>
                 </div>
             </div>
 
-            <div class="flex flex-wrap items-center justify-center gap-2 pt-0.5">
-                <button type="button" onclick="toggleRefCard()" class="bg-sky-600 hover:bg-sky-500 text-white font-black px-4 py-1.5 rounded-xl text-xs sm:text-sm shadow-sm transition">
+            <div class="flex flex-wrap items-center justify-center gap-2.5 pt-1">
+                <button type="button" onclick="toggleRefCard()" class="bg-sky-600 hover:bg-sky-500 text-white font-black px-4 py-2 rounded-xl text-sm shadow-sm transition">
                     📖 打開完整《符號對照卡》重溫弱項
                 </button>
-                <button id="btn-retry-sync" type="button" onclick="sendRecordToGoogleSheets(true)" class="bg-indigo-600 hover:bg-indigo-500 text-white font-black px-4 py-1.5 rounded-xl text-xs sm:text-sm shadow-sm transition">
+                <button id="btn-retry-sync" type="button" onclick="sendRecordToGoogleSheets(true)" class="bg-indigo-600 hover:bg-indigo-500 text-white font-black px-4 py-2 rounded-xl text-sm shadow-sm transition">
                     📤 傳送／補傳成績至老師試算表
                 </button>
-                <span class="bg-emerald-50 border border-emerald-300 text-emerald-900 font-black px-3 py-1.5 rounded-xl text-xs sm:text-sm">
+                <span class="bg-emerald-50 border border-emerald-300 text-emerald-900 font-black px-3.5 py-2 rounded-xl text-sm">
                     📸 請保留此成績單畫面，對照領取工作紙！
                 </span>
             </div>
@@ -571,7 +568,7 @@
     </section>
 
     <!-- 浮動提示橫幅（Toast） -->
-    <div id="toast-banner" class="hidden fixed bottom-3 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white font-black px-4 py-2 rounded-2xl shadow-2xl border-2 border-amber-400 text-xs sm:text-sm text-center max-w-md">
+    <div id="toast-banner" class="hidden fixed bottom-4 left-1/2 -translate-x-1/2 z-50 bg-slate-900 text-white font-black px-5 py-2.5 rounded-2xl shadow-2xl border-2 border-amber-400 text-sm sm:text-base text-center max-w-md">
         <span id="toast-text">提示訊息</span>
     </div>
 
@@ -656,10 +653,10 @@
             const disp = document.getElementById("keypad-display");
             if (selectedSeatNumber === "") {
                 disp.textContent = "未選擇";
-                disp.className = "font-mono font-black text-xl sm:text-2xl text-slate-400 tracking-wider";
+                disp.className = "font-mono font-black text-2xl sm:text-3xl text-slate-400 tracking-wider";
             } else {
                 disp.textContent = selectedSeatNumber;
-                disp.className = "font-mono font-black text-xl sm:text-2xl text-indigo-800 tracking-wider";
+                disp.className = "font-mono font-black text-2xl sm:text-3xl text-indigo-800 tracking-wider";
             }
         }
 
@@ -1164,11 +1161,11 @@
             if (gameState.colorCodingEnabled) {
                 const remain = Math.max(0, 5 - gameState.colorAssistedCorrectCount);
                 btn.textContent = `🎨 位值色碼：開(${remain})`;
-                btn.className = "bg-purple-600 text-white font-black px-2.5 py-1 rounded-xl text-xs shadow-2xs transition";
+                btn.className = "bg-purple-600 text-white font-black px-3 py-1 rounded-xl text-xs sm:text-sm shadow-2xs transition";
                 if (legend) legend.classList.remove("hidden");
             } else {
                 btn.textContent = "🎨 位值色碼：關";
-                btn.className = "bg-slate-200 text-slate-700 font-black px-2.5 py-1 rounded-xl text-xs transition";
+                btn.className = "bg-slate-200 text-slate-700 font-black px-3 py-1 rounded-xl text-xs sm:text-sm transition";
                 if (legend) legend.classList.add("hidden");
             }
         }
@@ -1215,7 +1212,7 @@
             document.querySelectorAll(".opt-btn").forEach(btn => {
                 if (btn.dataset.value && btn.dataset.letter) {
                     const formatted = formatPlaceValueHtml(btn.dataset.value, q.domain);
-                    btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 flex items-center justify-center shrink-0 text-sm">${btn.dataset.letter}</span><span class="leading-snug">${formatted}</span>`;
+                    btn.innerHTML = `<span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 flex items-center justify-center shrink-0 text-base">${btn.dataset.letter}</span><span class="leading-snug">${formatted}</span>`;
                 }
             });
         }
@@ -1224,9 +1221,9 @@
         function selectDuration(mins, btnEl) {
             selectedDurationMinutes = mins;
             document.querySelectorAll(".dur-btn").forEach(b => {
-                b.className = "dur-btn py-1.5 rounded-xl border-2 border-slate-300 bg-white font-black text-xs sm:text-sm text-slate-700 hover:border-indigo-500 transition";
+                b.className = "dur-btn py-2 rounded-xl border-2 border-slate-300 bg-white font-black text-sm sm:text-base text-slate-700 hover:border-indigo-500 transition";
             });
-            btnEl.className = "dur-btn py-1.5 rounded-xl border-2 border-indigo-600 bg-indigo-600 font-black text-xs sm:text-sm text-white shadow-sm transition";
+            btnEl.className = "dur-btn py-2 rounded-xl border-2 border-indigo-600 bg-indigo-600 font-black text-sm sm:text-base text-white shadow-sm transition";
         }
 
         function startGame() {
@@ -1483,13 +1480,13 @@
             const lvBadge = document.getElementById("display-level-badge");
             if (dStat.level === 1) {
                 lvBadge.textContent = "🟢 Lv.1 基礎檔案";
-                lvBadge.className = "bg-emerald-100 text-emerald-900 font-black px-2.5 py-1 rounded-xl text-xs";
+                lvBadge.className = "bg-emerald-100 text-emerald-900 font-black px-3 py-1 rounded-xl text-xs sm:text-sm";
             } else if (dStat.level === 2) {
                 lvBadge.textContent = "🔵 Lv.2 進階加密";
-                lvBadge.className = "bg-sky-100 text-sky-900 font-black px-2.5 py-1 rounded-xl text-xs";
+                lvBadge.className = "bg-sky-100 text-sky-900 font-black px-3 py-1 rounded-xl text-xs sm:text-sm";
             } else {
                 lvBadge.textContent = "🟣 Lv.3 首席除錯官";
-                lvBadge.className = "bg-purple-100 text-purple-900 font-black px-2.5 py-1 rounded-xl text-xs";
+                lvBadge.className = "bg-purple-100 text-purple-900 font-black px-3 py-1 rounded-xl text-xs sm:text-sm";
             }
 
             document.getElementById("q-scene-badge").textContent = q.scene;
@@ -1518,30 +1515,24 @@
 
             const optsContainer = document.getElementById("options-container");
             optsContainer.innerHTML = "";
-
-            const isLongChinese = q.domain === "chinese" && q.options.some(o => o.length >= 6);
-            optsContainer.className = isLongChinese
-                ? "grid grid-cols-1 gap-1.5 mb-2"
-                : "grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2";
+            optsContainer.className = "grid grid-cols-1 sm:grid-cols-2 gap-2.5 sm:gap-3";
 
             if (q.type === "AI_AUDIT") {
                 document.getElementById("q-type-badge").textContent = "🤖 必考 AI 審核專題";
-                document.getElementById("q-type-badge").className = "bg-purple-100 text-purple-900 font-black px-2 py-0.5 rounded-full text-xs";
+                document.getElementById("q-type-badge").className = "bg-purple-100 text-purple-900 font-black px-3 py-1 rounded-full text-xs sm:text-sm";
                 document.getElementById("ai-audit-box").classList.remove("hidden");
                 document.getElementById("ai-audit-claim").textContent = q.aiClaim;
                 document.getElementById("ai-hint-section").classList.add("hidden");
 
-                optsContainer.className = "grid grid-cols-1 sm:grid-cols-2 gap-2 mb-2";
-
                 const btnApprove = document.createElement("button");
                 btnApprove.type = "button";
-                btnApprove.className = "opt-btn bg-emerald-50 hover:bg-emerald-100 border-2 border-emerald-400 rounded-2xl p-3 font-black text-emerald-950 text-sm sm:text-base transition text-center shadow-2xs";
+                btnApprove.className = "opt-btn bg-emerald-50 hover:bg-emerald-100 border-2 border-emerald-400 rounded-2xl p-3.5 sm:p-4 font-black text-emerald-950 text-base sm:text-lg transition text-center shadow-2xs";
                 btnApprove.innerHTML = "✅ AI 答案正確（通過審核）";
                 btnApprove.onclick = () => handleAiAuditDecision(true);
 
                 const btnReject = document.createElement("button");
                 btnReject.type = "button";
-                btnReject.className = "opt-btn bg-rose-50 hover:bg-rose-100 border-2 border-rose-400 rounded-2xl p-3 font-black text-rose-950 text-sm sm:text-base transition text-center shadow-2xs";
+                btnReject.className = "opt-btn bg-rose-50 hover:bg-rose-100 border-2 border-rose-400 rounded-2xl p-3.5 sm:p-4 font-black text-rose-950 text-base sm:text-lg transition text-center shadow-2xs";
                 btnReject.innerHTML = "🚨 AI 出錯了！（駁回並修正）";
                 btnReject.onclick = () => handleAiAuditDecision(false);
 
@@ -1549,7 +1540,7 @@
                 optsContainer.appendChild(btnReject);
             } else {
                 document.getElementById("q-type-badge").textContent = "📜 情境解碼任務";
-                document.getElementById("q-type-badge").className = "bg-white border border-slate-200 text-slate-700 font-black px-2 py-0.5 rounded-full text-xs";
+                document.getElementById("q-type-badge").className = "bg-slate-100 border border-slate-200 text-slate-700 font-black px-3 py-1 rounded-full text-xs sm:text-sm";
                 document.getElementById("ai-audit-box").classList.add("hidden");
                 document.getElementById("ai-hint-section").classList.remove("hidden");
 
@@ -1566,9 +1557,9 @@
                     btn.type = "button";
                     btn.dataset.value = optText;
                     btn.dataset.letter = letters[idx];
-                    btn.className = "opt-btn bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-2xl px-3 py-2 font-black text-slate-900 text-sm sm:text-base flex items-center gap-2 transition text-left huama-font";
+                    btn.className = "opt-btn bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-2xl px-4 py-3 font-black text-slate-900 text-base sm:text-xl flex items-center gap-3 transition text-left huama-font";
                     const formattedOpt = formatPlaceValueHtml(optText, q.domain);
-                    btn.innerHTML = `<span class="w-7 h-7 rounded-lg bg-indigo-100 text-indigo-800 flex items-center justify-center shrink-0 text-sm">${letters[idx]}</span><span class="leading-snug">${formattedOpt}</span>`;
+                    btn.innerHTML = `<span class="w-8 h-8 rounded-lg bg-indigo-100 text-indigo-800 flex items-center justify-center shrink-0 text-base">${letters[idx]}</span><span class="leading-snug">${formattedOpt}</span>`;
                     btn.onclick = () => handleNormalAnswer(optText, btn);
                     optsContainer.appendChild(btn);
                 });
@@ -1627,9 +1618,9 @@
             document.querySelectorAll(".opt-btn").forEach(b => {
                 b.disabled = true;
                 if (b.dataset.value === q.answer) {
-                    b.className = "opt-btn bg-emerald-100 border-2 border-emerald-600 rounded-2xl px-3 py-2 font-black text-emerald-950 text-sm sm:text-base flex items-center gap-2 text-left huama-font";
+                    b.className = "opt-btn bg-emerald-100 border-2 border-emerald-600 rounded-2xl px-4 py-3 font-black text-emerald-950 text-base sm:text-xl flex items-center gap-3 text-left huama-font";
                 } else if (b === clickedBtn && !isCorrect) {
-                    b.className = "opt-btn bg-rose-100 border-2 border-rose-500 rounded-2xl px-3 py-2 font-black text-rose-950 text-sm sm:text-base flex items-center gap-2 text-left huama-font";
+                    b.className = "opt-btn bg-rose-100 border-2 border-rose-500 rounded-2xl px-4 py-3 font-black text-rose-950 text-base sm:text-xl flex items-center gap-3 text-left huama-font";
                 } else {
                     b.classList.add("opacity-50");
                 }
@@ -1688,7 +1679,7 @@
                     shuffleArray([...q.options]).forEach(optText => {
                         const btn = document.createElement("button");
                         btn.type = "button";
-                        btn.className = "corr-btn bg-white hover:bg-amber-100 border-2 border-amber-400 rounded-xl px-3 py-2 font-black text-slate-900 text-sm transition huama-font";
+                        btn.className = "corr-btn bg-white hover:bg-amber-100 border-2 border-amber-400 rounded-xl px-4 py-2.5 font-black text-slate-900 text-base sm:text-lg transition huama-font";
                         btn.innerHTML = formatPlaceValueHtml(optText, q.domain);
                         btn.onclick = () => {
                             if (gameState.isCurrentQuestionAnswered) return;
@@ -1701,13 +1692,13 @@
                                 gameState.aiAuditStats.correct++;
                                 recordConceptDiagnostics(q, true, elapsedSec, "", dStat.simplified);
                                 appendHumanLog(q, true, `抓包AI並修正為「${optText}」`, elapsedSec);
-                                btn.className = "corr-btn bg-emerald-100 border-2 border-emerald-600 rounded-xl px-3 py-2 font-black text-emerald-950 text-sm huama-font";
+                                btn.className = "corr-btn bg-emerald-100 border-2 border-emerald-600 rounded-xl px-4 py-2.5 font-black text-emerald-950 text-base sm:text-lg huama-font";
                                 processDomainOutcome(q.domain, true, elapsedSec, `⚡ 成功抓包並修正 AI 錯誤！${q.explain}`, true, diffHtml);
                             } else {
                                 const mathTag = (q.optionTags && q.optionTags[optText]) || q.conceptTag;
                                 recordConceptDiagnostics(q, false, elapsedSec, mathTag, dStat.simplified);
                                 appendHumanLog(q, false, `有發現AI錯，但誤改為「${optText}」`, elapsedSec);
-                                btn.className = "corr-btn bg-rose-100 border-2 border-rose-500 rounded-xl px-3 py-2 font-black text-rose-950 text-sm huama-font";
+                                btn.className = "corr-btn bg-rose-100 border-2 border-rose-500 rounded-xl px-4 py-2.5 font-black text-rose-950 text-base sm:text-lg huama-font";
                                 processDomainOutcome(q.domain, false, elapsedSec, `你成功發現 AI 出錯，但正確答案應該是「${q.answer}」。${q.explain}`, true, diffHtml);
                             }
                         };
@@ -1764,7 +1755,7 @@
                     }
                 }
 
-                fbPanel.className = "rounded-2xl p-3 border-2 flex flex-col gap-2 shadow-xs bg-emerald-50 border-emerald-400 text-emerald-950";
+                fbPanel.className = "mt-3 rounded-2xl p-3.5 sm:p-4 border-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs bg-emerald-50 border-emerald-400 text-emerald-950";
                 fbTitle.textContent = `🎉 答對了！（+${basePts} 分）`;
                 fbDetail.textContent = explainText;
             } else {
@@ -1778,7 +1769,7 @@
 
                 if (gameState.shields > 0) {
                     gameState.shields--;
-                    fbPanel.className = "rounded-2xl p-3 border-2 flex flex-col gap-2 shadow-xs bg-amber-50 border-amber-400 text-amber-950";
+                    fbPanel.className = "mt-3 rounded-2xl p-3.5 sm:p-4 border-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs bg-amber-50 border-amber-400 text-amber-950";
                     fbTitle.textContent = "🛡️ 偵探護盾啟動！已為你抵銷一次失誤降級：";
                     fbDetail.textContent = explainText;
                 } else {
@@ -1793,7 +1784,7 @@
                         }
                     }
 
-                    fbPanel.className = "rounded-2xl p-3 border-2 flex flex-col gap-2 shadow-xs bg-rose-50 border-rose-400 text-rose-950";
+                    fbPanel.className = "mt-3 rounded-2xl p-3.5 sm:p-4 border-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 shadow-xs bg-rose-50 border-rose-400 text-rose-950";
                     fbTitle.textContent = "💡 再接再厲！看看解析：";
                     fbDetail.textContent = explainText;
                 }
@@ -1918,7 +1909,7 @@
             const btns = document.querySelectorAll(".bias-opt-btn");
             btns.forEach(btn => {
                 btn.disabled = false;
-                btn.className = "bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-2.5 font-bold text-slate-800 text-xs sm:text-sm flex items-center gap-2 transition";
+                btn.className = "bias-opt-btn w-full bg-slate-50 hover:bg-indigo-50 border-2 border-slate-300 hover:border-indigo-500 rounded-xl p-3 font-bold text-slate-800 text-sm sm:text-base flex items-center gap-2.5 transition";
             });
 
             const timerEl = document.getElementById("bias-timer-display");
@@ -1930,9 +1921,9 @@
             btns.forEach((btn, idx) => {
                 btn.disabled = true;
                 if (idx === 0) {
-                    btn.className = "bias-opt-btn w-full bg-emerald-100 border-2 border-emerald-600 rounded-xl p-2.5 font-black text-emerald-950 text-xs sm:text-sm flex items-center gap-2 shadow-2xs";
+                    btn.className = "bias-opt-btn w-full bg-emerald-100 border-2 border-emerald-600 rounded-xl p-3 font-black text-emerald-950 text-sm sm:text-base flex items-center gap-2.5 shadow-2xs";
                 } else if (btn === clickedBtn && selectedIdx !== 0) {
-                    btn.className = "bias-opt-btn w-full bg-rose-100 border-2 border-rose-500 rounded-xl p-2.5 font-bold text-rose-950 text-xs sm:text-sm flex items-center gap-2";
+                    btn.className = "bias-opt-btn w-full bg-rose-100 border-2 border-rose-500 rounded-xl p-3 font-bold text-rose-950 text-sm sm:text-base flex items-center gap-2.5";
                 } else {
                     btn.classList.add("opacity-50");
                 }
@@ -1945,10 +1936,10 @@
             const fbTitle = document.getElementById("bias-feedback-title");
             if (selectedIdx === 0) {
                 fbTitle.textContent = "🎉 完全猜中！你說中了核心原因！";
-                fbTitle.className = "font-black text-emerald-800 text-sm mb-0.5";
+                fbTitle.className = "font-black text-emerald-800 text-base mb-1";
             } else {
                 fbTitle.textContent = "💡 好嘗試！其實真正原因是 A 喔：";
-                fbTitle.className = "font-black text-indigo-950 text-sm mb-0.5";
+                fbTitle.className = "font-black text-indigo-950 text-base mb-1";
             }
             fbBox.classList.remove("hidden");
             document.getElementById("btn-to-report").classList.remove("hidden");
@@ -2080,8 +2071,8 @@
             if (badgeEl) {
                 badgeEl.textContent = `📋 回家任務：工作紙 ${assignedWsCode}`;
                 badgeEl.className = allMastered
-                    ? "bg-purple-700 text-white font-black px-3 py-0.5 rounded-full text-xs shadow-2xs"
-                    : "bg-rose-600 text-white font-black px-3 py-0.5 rounded-full text-xs shadow-2xs";
+                    ? "bg-purple-700 text-white font-black px-3.5 py-0.5 rounded-full text-xs sm:text-sm shadow-2xs"
+                    : "bg-rose-600 text-white font-black px-3.5 py-0.5 rounded-full text-xs sm:text-sm shadow-2xs";
             }
 
             drawDiamondRadarChart(scoreRoman, scoreChinese, scoreHuama, scoreAttitude, weakest.key);
@@ -2103,7 +2094,7 @@
 
             items.forEach(html => {
                 const li = document.createElement("li");
-                li.className = "bg-white/90 rounded-xl px-2.5 py-1 border border-amber-200 leading-snug";
+                li.className = "bg-white/90 rounded-xl px-3 py-1.5 border border-amber-200 leading-snug";
                 li.innerHTML = html;
                 adviceContainer.appendChild(li);
             });
@@ -2140,7 +2131,7 @@
             if (!latestReportPayload) return;
             const badge = document.getElementById("sync-status-badge");
             badge.textContent = "⏳ 正在傳送成績至老師試算表...";
-            badge.className = "bg-sky-100 border border-sky-300 text-sky-900 font-black px-3 py-1.5 rounded-2xl text-xs";
+            badge.className = "bg-sky-100 border border-sky-300 text-sky-900 font-black px-3.5 py-2 rounded-2xl text-xs sm:text-sm";
 
             try {
                 await fetch(GOOGLE_SHEETS_WEBAPP_URL, {
@@ -2150,13 +2141,13 @@
                     body: JSON.stringify(latestReportPayload)
                 });
                 badge.textContent = "✅ 已成功傳送至老師 Google Sheets";
-                badge.className = "bg-emerald-100 border border-emerald-400 text-emerald-950 font-black px-3 py-1.5 rounded-2xl text-xs";
+                badge.className = "bg-emerald-100 border border-emerald-400 text-emerald-950 font-black px-3.5 py-2 rounded-2xl text-xs sm:text-sm";
                 if (isManualRetry) {
                     showToast("✅ 成績與診斷報告已成功補傳至老師試算表！");
                 }
             } catch (err) {
                 badge.textContent = "⚠️ 傳送受阻，請檢查 Wi-Fi 後按下方補傳";
-                badge.className = "bg-rose-100 border border-rose-400 text-rose-950 font-black px-3 py-1.5 rounded-2xl text-xs";
+                badge.className = "bg-rose-100 border border-rose-400 text-rose-950 font-black px-3.5 py-2 rounded-2xl text-xs sm:text-sm";
                 if (isManualRetry) {
                     showToast("⚠️ 網絡連線不穩，請確認 iPad 已連上課室 Wi-Fi 後再按補傳！");
                 }
