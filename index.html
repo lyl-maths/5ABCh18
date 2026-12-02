@@ -84,13 +84,19 @@
     <!-- ================= 畫面一：iPad 寬屏免捲動登入與小鍵盤選學號 ================= -->
     <section id="screen-start" class="h-dvh flex items-center justify-center p-2 sm:p-3 overflow-hidden">
         <div class="bg-white rounded-3xl w-full max-w-6xl p-4 sm:p-5 shadow-xl border-4 border-indigo-200 flex flex-col justify-between max-h-full">
-            <div class="text-center mb-2">
-                <span class="inline-flex items-center gap-1.5 bg-indigo-100 text-indigo-900 font-black px-3 py-0.5 rounded-full text-xs sm:text-sm">
-                    🧭 小五數學 × 數碼素養探索任務
-                </span>
-                <h1 class="text-xl sm:text-3xl font-black text-slate-900 tracking-tight mt-0.5">
-                    跨越時空解碼任務：數字密碼大挑戰
-                </h1>
+            <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
+                <div class="w-24 hidden sm:block"></div>
+                <div class="text-center flex-1">
+                    <span class="inline-flex items-center gap-1.5 bg-indigo-100 text-indigo-900 font-black px-3 py-0.5 rounded-full text-xs sm:text-sm">
+                        🧭 小五數學 × 數碼素養探索任務
+                    </span>
+                    <h1 class="text-xl sm:text-3xl font-black text-slate-900 tracking-tight mt-0.5">
+                        跨越時空解碼任務：數字密碼大挑戰
+                    </h1>
+                </div>
+                <button type="button" onclick="openClassDashboard()" class="bg-slate-100 hover:bg-indigo-100 text-slate-700 hover:text-indigo-900 border border-slate-300 font-black px-3 py-1.5 rounded-xl text-xs transition shrink-0">
+                    📺 教師戰情室
+                </button>
             </div>
 
             <div class="grid grid-cols-1 md:grid-cols-12 gap-3 sm:gap-4 items-stretch">
@@ -225,9 +231,8 @@
 
         <!-- 全幅上下分佈主卡片：自動彈性分配剩餘高度，絕不超出畫面 -->
         <main class="bg-white rounded-3xl p-3 sm:p-4 shadow-md border-2 border-slate-200 w-full flex-1 min-h-0 flex flex-col justify-between gap-2">
-            <!-- 【上半部分】：標籤列 ＋ 題目與密碼大字並排區塊（省高度兼放大字體） -->
+            <!-- 【上半部分】：標籤列 ＋ 題目與密碼大字並排區塊 -->
             <div class="shrink-0">
-                <!-- 題目場景標籤與位值圖例 -->
                 <div class="flex flex-wrap items-center justify-between gap-1.5 mb-1.5">
                     <div class="flex flex-wrap items-center gap-1.5">
                         <span id="q-scene-badge" class="bg-indigo-600 text-white font-black px-2.5 py-0.5 rounded-full text-xs sm:text-sm">
@@ -249,13 +254,12 @@
                     </span>
                 </div>
 
-                <!-- 題目文字（左） ＋ 密碼超大展示框（右）並排，大字體又省垂直高度 -->
+                <!-- 題目文字（左） ＋ 密碼超大展示框（右）並排 -->
                 <div class="grid grid-cols-1 md:grid-cols-12 gap-2.5 items-center bg-slate-50 border-2 border-slate-200 rounded-2xl p-2.5 sm:p-3">
                     <div class="md:col-span-7">
                         <h2 id="q-title" class="text-lg sm:text-xl font-black text-slate-900 leading-snug">
                             載入題目中...
                         </h2>
-                        <!-- AI 審核專題專用：AI 回答展示區 -->
                         <div id="ai-audit-box" class="hidden mt-1.5 bg-purple-100/80 border-2 border-purple-300 rounded-xl px-3 py-1.5">
                             <div class="font-black text-purple-950 text-xs">
                                 🤖 AI 助手提交的解答（請判斷對錯）：
@@ -292,7 +296,6 @@
 
             <!-- 【底部部分】：AI 思維錦囊（作答前） / 即時解析＋繼續下一題按鈕（作答後） -->
             <div class="shrink-0">
-                <!-- 普通題專用：AI 思維錦囊（作答後自動隱藏以騰出高度給下一題按鈕） -->
                 <div id="ai-hint-section">
                     <button id="btn-ai-hint" type="button" onclick="revealAiHint()" class="bg-indigo-50 hover:bg-indigo-100 border-2 border-indigo-300 text-indigo-900 font-black px-3.5 py-1.5 rounded-xl text-xs sm:text-sm inline-flex items-center gap-1.5 transition">
                         <span>💡 呼叫 AI 思維錦囊（只給拆解方法，不給答案）</span>
@@ -301,7 +304,6 @@
                     </div>
                 </div>
 
-                <!-- 答題即時回饋與下一題按鈕 -->
                 <div id="feedback-panel" class="hidden rounded-2xl p-2.5 sm:p-3 border-2 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-2.5 shadow-xs">
                     <div class="min-w-0">
                         <div id="feedback-title" class="font-black text-base sm:text-lg leading-tight"></div>
@@ -417,15 +419,77 @@
                 <button type="button" onclick="closeTeacherModal()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-black px-3 py-1 rounded-xl text-xs">✕ 關閉</button>
             </div>
             <div class="bg-emerald-50 border border-emerald-300 rounded-xl p-2.5 mb-3 text-xs font-bold text-emerald-950">
-                ✅ 已綁定 Google Sheets 雲端收分網址（逐題作答明細為清晰中文人話）。
+                ✅ 已綁定 Google Sheets 雲端收分網址（支援即時戰情室自動刷新）。
             </div>
-            <p class="text-xs font-bold text-slate-600 mb-2">供老師在課前測試或觀課示範時一鍵切換難度與畫面：</p>
             <div class="grid grid-cols-1 gap-2 text-xs sm:text-sm font-black">
+                <button type="button" onclick="openClassDashboard()" class="bg-rose-600 hover:bg-rose-500 text-white p-2.5 rounded-xl text-left shadow-sm">📺 開啟「全班即時數據大螢幕戰情室」（每 5 秒刷新）</button>
                 <button type="button" onclick="teacherJumpLevel(1)" class="bg-emerald-100 hover:bg-emerald-200 text-emerald-950 p-2.5 rounded-xl text-left">🟢 切換全範疇至 Lv.1 基礎檔案</button>
                 <button type="button" onclick="teacherJumpLevel(2)" class="bg-sky-100 hover:bg-sky-200 text-sky-950 p-2.5 rounded-xl text-left">🔵 切換全範疇至 Lv.2 進階加密</button>
                 <button type="button" onclick="teacherJumpLevel(3)" class="bg-purple-100 hover:bg-purple-200 text-purple-950 p-2.5 rounded-xl text-left">🟣 切換全範疇至 Lv.3 首席除錯官</button>
                 <button type="button" onclick="teacherTriggerBias()" class="bg-amber-100 hover:bg-amber-200 text-amber-950 p-2.5 rounded-xl text-left">⏳ 立即預覽「最後 1 分鐘終極思考題」</button>
                 <button type="button" onclick="teacherTriggerReport()" class="bg-indigo-600 hover:bg-indigo-500 text-white p-2.5 rounded-xl text-left">📊 立即預覽「鑽石四軸雷達圖成績單」並測試傳送</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ================= 彈窗：全班即時數據大螢幕戰情室（每 5 秒自動刷新） ================= -->
+    <div id="class-dashboard-modal" class="hidden fixed inset-0 z-50 bg-slate-900/90 backdrop-blur-xs flex items-center justify-center p-2 sm:p-4">
+        <div class="bg-white rounded-3xl max-w-6xl w-full h-[94dvh] p-4 sm:p-5 shadow-2xl border-4 border-indigo-500 flex flex-col justify-between overflow-hidden">
+            <!-- 頂部標題與控制列 -->
+            <div class="flex flex-wrap items-center justify-between gap-2 border-b-2 border-slate-200 pb-2.5 shrink-0">
+                <div>
+                    <h2 class="text-xl sm:text-2xl font-black text-slate-900">📺 全班即時解碼數據戰情室</h2>
+                    <p id="dashboard-last-update" class="text-xs font-bold text-slate-500">等待同步資料...</p>
+                </div>
+                <div class="flex items-center gap-2">
+                    <button type="button" onclick="fetchClassData()" class="bg-indigo-600 hover:bg-indigo-500 text-white font-black px-4 py-1.5 rounded-xl text-xs sm:text-sm shadow-2xs">
+                        🔄 立即刷新
+                    </button>
+                    <button type="button" onclick="closeClassDashboard()" class="bg-slate-200 hover:bg-slate-300 text-slate-800 font-black px-4 py-1.5 rounded-xl text-xs sm:text-sm">
+                        ✕ 關閉
+                    </button>
+                </div>
+            </div>
+
+            <!-- 關鍵指標摘要卡片 -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2.5 my-2.5 shrink-0">
+                <div class="bg-indigo-50 border-2 border-indigo-200 rounded-2xl p-2.5 text-center">
+                    <div class="text-xs font-bold text-indigo-800">已提交人數</div>
+                    <div id="stat-total-students" class="text-2xl sm:text-3xl font-black text-indigo-950">0 人</div>
+                </div>
+                <div class="bg-amber-50 border-2 border-amber-200 rounded-2xl p-2.5 text-center">
+                    <div class="text-xs font-bold text-amber-800">全班平均分</div>
+                    <div id="stat-avg-score" class="text-2xl sm:text-3xl font-black text-amber-950">0 分</div>
+                </div>
+                <div class="bg-rose-50 border-2 border-rose-200 rounded-2xl p-2.5 text-center">
+                    <div class="text-xs font-bold text-rose-800">全班最高頻難點</div>
+                    <div id="stat-top-weakness" class="text-xs sm:text-sm font-black text-rose-900 mt-1 line-clamp-2">暫無</div>
+                </div>
+                <div class="bg-emerald-50 border-2 border-emerald-200 rounded-2xl p-2.5 text-center">
+                    <div class="text-xs font-bold text-emerald-800">工作紙派發分佈</div>
+                    <div id="stat-ws-dist" class="text-xs sm:text-sm font-black text-emerald-950 mt-1">A:0 B:0 C:0 D:0 E:0</div>
+                </div>
+            </div>
+
+            <!-- 全班學號詳細數據表格 -->
+            <div class="flex-1 overflow-y-auto border-2 border-slate-200 rounded-2xl">
+                <table class="w-full text-left border-collapse text-xs sm:text-sm">
+                    <thead class="bg-slate-100 text-slate-800 font-black sticky top-0 z-10">
+                        <tr>
+                            <th class="p-2.5 border-b">學號</th>
+                            <th class="p-2.5 border-b">總分</th>
+                            <th class="p-2.5 border-b">🏛️ 羅馬</th>
+                            <th class="p-2.5 border-b">🏦 大寫</th>
+                            <th class="p-2.5 border-b">🍜 數碼</th>
+                            <th class="p-2.5 border-b">🕵️ AI查證</th>
+                            <th class="p-2.5 border-b">確認難點</th>
+                            <th class="p-2.5 border-b">派發工作紙</th>
+                        </tr>
+                    </thead>
+                    <tbody id="class-records-tbody" class="divide-y divide-slate-200 font-bold text-slate-700">
+                        <tr><td colspan="8" class="p-6 text-center text-slate-400">載入全班數據中...</td></tr>
+                    </tbody>
+                </table>
             </div>
         </div>
     </div>
@@ -580,6 +644,14 @@
     <script>
         // ==================== 0. Google Sheets 統一收分網址 ====================
         const GOOGLE_SHEETS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbz7jFRYO2J7DsYbUmNumolzPfpD2768OImqnUw8o4d0CD8ivV5WfiERISbqybVhgKQS/exec";
+
+        // 支援網址參數 ?teacher=1 直接開啟全班即時數據戰情室
+        window.addEventListener("DOMContentLoaded", () => {
+            const params = new URLSearchParams(window.location.search);
+            if (params.get("teacher") === "1") {
+                openClassDashboard();
+            }
+        });
 
         // ==================== 1. Web Audio API 課堂提示音（嘟嘟聲） ====================
         let audioCtx = null;
@@ -1333,7 +1405,90 @@
             showFinalReport();
         }
 
-        // ==================== 7. 錯誤字紅筆刪除線對比生成器 ====================
+        // ==================== 7. 全班即時數據大螢幕戰情室 ====================
+        let dashboardPollTimer = null;
+
+        function openClassDashboard() {
+            closeTeacherModal();
+            document.getElementById("class-dashboard-modal").classList.remove("hidden");
+            fetchClassData();
+            clearInterval(dashboardPollTimer);
+            dashboardPollTimer = setInterval(fetchClassData, 5000);
+        }
+
+        function closeClassDashboard() {
+            document.getElementById("class-dashboard-modal").classList.add("hidden");
+            clearInterval(dashboardPollTimer);
+        }
+
+        async function fetchClassData() {
+            try {
+                const res = await fetch(GOOGLE_SHEETS_WEBAPP_URL);
+                const data = await res.json();
+                if (data.status === "success") {
+                    renderClassDashboard(data.records || []);
+                    const now = new Date().toLocaleTimeString("zh-HK", { hour12: false });
+                    document.getElementById("dashboard-last-update").textContent = `最後更新時間：${now}（每 5 秒自動同步）`;
+                }
+            } catch (err) {
+                document.getElementById("dashboard-last-update").textContent = "⚠️ 無法讀取數據，請確認 Apps Script 已重新部署新版本";
+            }
+        }
+
+        function renderClassDashboard(records) {
+            const latestBySeat = {};
+            records.forEach(r => {
+                const key = r.seatNumber || r.studentName;
+                latestBySeat[key] = r;
+            });
+            const uniqueList = Object.values(latestBySeat).sort((a, b) => Number(a.seatNumber) - Number(b.seatNumber));
+
+            document.getElementById("stat-total-students").textContent = `${uniqueList.length} 人`;
+            const avg = uniqueList.length > 0
+                ? Math.round(uniqueList.reduce((sum, r) => sum + r.score, 0) / uniqueList.length)
+                : 0;
+            document.getElementById("stat-avg-score").textContent = `${avg} 分`;
+
+            const wsCount = { A: 0, B: 0, C: 0, D: 0, E: 0 };
+            const weaknessFreq = {};
+            uniqueList.forEach(r => {
+                const m = r.recommendedWorksheet.match(/[A-E]/);
+                if (m) wsCount[m[0]]++;
+                if (r.confirmedWeaknesses && !r.confirmedWeaknesses.startsWith("無")) {
+                    r.confirmedWeaknesses.split("\n").forEach(w => {
+                        const cleanW = w.replace(/\s*\[.*?\]|\s*\(.*?\)/g, "").trim();
+                        if (cleanW) weaknessFreq[cleanW] = (weaknessFreq[cleanW] || 0) + 1;
+                    });
+                }
+            });
+
+            document.getElementById("stat-ws-dist").textContent =
+                `A:${wsCount.A}  B:${wsCount.B}  C:${wsCount.C}  D:${wsCount.D}  E:${wsCount.E}`;
+
+            const topWeak = Object.entries(weaknessFreq).sort((a, b) => b[1] - a[1])[0];
+            document.getElementById("stat-top-weakness").textContent = topWeak ? `${topWeak[0]} (${topWeak[1]}人)` : "暫無明顯難點";
+
+            const tbody = document.getElementById("class-records-tbody");
+            if (uniqueList.length === 0) {
+                tbody.innerHTML = `<tr><td colspan="8" class="p-6 text-center text-slate-400">目前尚未有學生提交成績</td></tr>`;
+                return;
+            }
+
+            tbody.innerHTML = uniqueList.map(r => `
+                <tr class="hover:bg-slate-50">
+                    <td class="p-2.5 font-black text-indigo-900">${escapeHtml(r.seatNumber)} 號</td>
+                    <td class="p-2.5 font-black text-amber-700">${r.score}</td>
+                    <td class="p-2.5">${escapeHtml(r.romanStat)}</td>
+                    <td class="p-2.5">${escapeHtml(r.chineseStat)}</td>
+                    <td class="p-2.5">${escapeHtml(r.huamaStat)}</td>
+                    <td class="p-2.5">${escapeHtml(r.aiAuditStat)}</td>
+                    <td class="p-2.5 text-rose-700 text-xs max-w-xs truncate" title="${escapeHtml(r.confirmedWeaknesses)}">${escapeHtml(r.confirmedWeaknesses.split("\n")[0])}</td>
+                    <td class="p-2.5"><span class="bg-indigo-100 text-indigo-900 px-2 py-0.5 rounded-md font-black">${escapeHtml(r.recommendedWorksheet)}</span></td>
+                </tr>
+            `).join("");
+        }
+
+        // ==================== 8. 錯誤字紅筆刪除線對比生成器 ====================
         function buildDiffComparisonHtml(wrongText, rightText) {
             if (!wrongText || !rightText || wrongText === rightText) return "";
             const wChars = Array.from(wrongText);
@@ -1355,7 +1510,7 @@
             return `🔍 破綻對比：<del class="text-rose-700 bg-rose-200 px-1.5 rounded">${escapeHtml(wrongText)}</del> <span class="mx-1 font-black text-slate-700">➔</span> <strong class="text-emerald-800 bg-emerald-200 px-1.5 rounded">${escapeHtml(rightText)}</strong>`;
         }
 
-        // ==================== 8. 100% 零重複題庫與動態題目生成器 ====================
+        // ==================== 9. 100% 零重複題庫與動態題目生成器 ====================
         function loadNextQuestion() {
             if (gameState.isGameEnded) return;
             if (gameState.currentQuestion && !gameState.isCurrentQuestionAnswered) {
@@ -1480,7 +1635,7 @@
             }
         }
 
-        // ==================== 9. 渲染題目與防誤判互動邏輯 ====================
+        // ==================== 10. 渲染題目與防誤判互動邏輯 ====================
         function renderQuestion(q, dStat) {
             const lvBadge = document.getElementById("display-level-badge");
             if (dStat.level === 1) {
@@ -1718,7 +1873,6 @@
             const dStat = gameState.domainStats[domain];
             dStat.total++;
 
-            // 隱藏錦囊與修正框，為底部「繼續下一題」面板騰出空間，確保零捲動
             document.getElementById("ai-hint-section").classList.add("hidden");
             document.getElementById("audit-correction-box").classList.add("hidden");
 
@@ -1814,7 +1968,7 @@
             fbPanel.classList.remove("hidden");
         }
 
-        // ==================== 10. 三階段長時間未作答漸進提示 & 防亂按冷卻 ====================
+        // ==================== 11. 三階段長時間未作答漸進提示 & 防亂按冷卻 ====================
         function startIdleTracker() {
             stopIdleTracker();
             idleSeconds = 0;
@@ -1882,7 +2036,7 @@
             }, 1000);
         }
 
-        // ==================== 11. 精準單區《電子符號對照卡》 ====================
+        // ==================== 12. 精準單區《電子符號對照卡》 ====================
         function toggleRefCard() {
             const modal = document.getElementById("ref-card-modal");
             const isOpening = modal.classList.contains("hidden");
@@ -1904,7 +2058,7 @@
             document.getElementById("btn-top-refcard").classList.remove("animate-hint-highlight");
         }
 
-        // ==================== 12. 最後 1 分鐘「AI 數據偏見」互動探究題 ====================
+        // ==================== 13. 最後 1 分鐘「AI 數據偏見」互動探究題 ====================
         function openBiasInquiryModal() {
             stopIdleTracker();
             document.getElementById("anti-guess-modal").classList.add("hidden");
@@ -1954,7 +2108,7 @@
             document.getElementById("btn-to-report").classList.remove("hidden");
         }
 
-        // ==================== 13. 個人成績單、「鑽石四軸雷達圖」與 Google Sheets 同步 ====================
+        // ==================== 14. 個人成績單、「鑽石四軸雷達圖」與 Google Sheets 同步 ====================
         let latestReportPayload = null;
 
         function buildFilteredWeaknessSummary() {
@@ -2256,7 +2410,7 @@
             });
         }
 
-        // ==================== 14. 通用輔助函式 ====================
+        // ==================== 15. 通用輔助函式 ====================
         function shuffleArray(arr) {
             for (let i = arr.length - 1; i > 0; i--) {
                 const j = Math.floor(Math.random() * (i + 1));
